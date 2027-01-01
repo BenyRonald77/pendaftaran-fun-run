@@ -908,3 +908,4 @@ Next.js 14 + TypeScript + Prisma 5.22 + SQLite + Tailwind CSS, `xlsx`, `pdf-lib`
 - 2027-01-01 — update #2: rapikan catatan API di README.
 - 2027-01-01 — update #3: cek ulang daftar endpoint admin.
 - 2027-01-01 — update #4: pemeliharaan rutin dokumentasi.
+- 2027-01-01 — update #5: verifikasi tautan endpoint di README.
